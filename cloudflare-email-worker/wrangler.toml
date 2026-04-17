@@ -1,0 +1,7 @@
+name = "devwp-email-forwarder"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+# Email routing - catches all emails to devwp.buzz
+[triggers]
+emails = ["*@devwp.buzz"]
